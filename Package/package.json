@@ -1,9 +1,9 @@
 {
   "name": "com.shade.nekoshaders",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "displayName": "NekoShaders",
   "description": "Set of useful shaders.",
-  "unity": "6000.0",
+  "unity": "6000.3",
   "author": {
     "name": "Shade"
   },
@@ -16,12 +16,12 @@
     {
       "displayName": "GradientMap Shader Samples",
       "description": "Example scene with materials configured with the GradientMap shader.",
-      "path": "/Samples~/GradientMap"
+      "path": "Samples~/GradientMap"
     },
     {
       "displayName": "GradientOverlay Shader Samples",
       "description": "Example scene with materials configured with the GradientOverlay shader.",
-      "path": "/Samples~/GradientOverlay"
+      "path": "Samples~/GradientOverlay"
     }
   ]
 }
