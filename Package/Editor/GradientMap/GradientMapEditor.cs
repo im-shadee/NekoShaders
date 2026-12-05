@@ -1,9 +1,8 @@
+#if UNITY_EDITOR
 using System;
 using UnityEditor;
 using UnityEditor.Rendering;
 using UnityEngine;
-
-#if UNITY_EDITOR
 
 namespace NekoShaders.Editor
 {

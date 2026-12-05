@@ -2,6 +2,7 @@
 using System;
 using UnityEngine;
 using UnityEditor;
+using UnityEditor.Rendering;
 
 namespace NekoShaders.Editor
 {
