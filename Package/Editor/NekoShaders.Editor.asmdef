@@ -1,7 +1,9 @@
 {
     "name": "NekoShaders.Editor",
     "rootNamespace": "",
-    "references": [],
+    "references": [
+        "GUID:010234a7a375d7d38b281b3bd3d6a16b"
+    ],
     "includePlatforms": [],
     "excludePlatforms": [
         "Editor"

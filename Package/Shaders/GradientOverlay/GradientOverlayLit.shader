@@ -604,5 +604,5 @@ Shader "Neko Shaders/GradientOverlayLit"
     }
 
     FallBack "Hidden/Universal Render Pipeline/FallbackError"
-    CustomEditor "Packages/com.shade.nekoshaders/Editor/GradientOverlay/GradientOverlayEditor"
+    CustomEditor "NekoShaders.Editor.GradientOverlayEditor"
 }

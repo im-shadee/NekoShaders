@@ -581,5 +581,5 @@ Shader "Neko Shaders/GradientMapLit"
     }
 
     FallBack "Hidden/Universal Render Pipeline/FallbackError"
-    CustomEditor "Packages/com.shade.nekoshaders/Editor/GradientMap/GradientMapEditor"
+    CustomEditor "NekoShaders.Editor.GradientMapEditor"
 }
