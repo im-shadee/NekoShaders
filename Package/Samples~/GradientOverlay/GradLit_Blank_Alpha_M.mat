@@ -1,0 +1,173 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: GradLit_Blank_Alpha_M
+  m_Shader: {fileID: 4800000, guid: bfcbad8fd33c496a9f7d52f19982ac24, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _ALPHAPREMULTIPLY_ON
+  - _SURFACE_TYPE_TRANSPARENT
+  m_InvalidKeywords:
+  - _MULTIPLYALPHA_ON
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3000
+  stringTagMap:
+    GradientOverlayData: '{"Colors":[{"r":1.0,"g":0.0,"b":0.0,"a":1.0},{"r":1.0,"g":0.2605348825454712,"b":0.0,"a":1.0},{"r":1.0,"g":0.5210663676261902,"b":0.000004303230525692925,"a":1.0},{"r":1.0,"g":0.666013777256012,"b":0.14032864570617677,"a":1.0},{"r":1.0,"g":0.7495036721229553,"b":0.35522934794425967,"a":1.0},{"r":1.0,"g":0.8330023884773254,"b":0.570152759552002,"a":1.0},{"r":1.0,"g":0.9165012240409851,"b":0.7850765585899353,"a":1.0},{"r":1.0,"g":1.0,"b":1.0,"a":1.0}],"ColorTimes":[0.0,0.1428549587726593,0.2857099175453186,0.4285648763179779,0.5714350938796997,0.7142900824546814,0.8571450114250183,1.0],"Alphas":[0.7764706015586853,1.0,1.0,1.0,1.0,1.0,1.0,1.0],"AlphaTimes":[0.0,0.1428549587726593,0.2857099175453186,0.4285648763179779,0.5714350938796997,0.7142900824546814,0.8571450114250183,1.0],"Mode":0}'
+    RenderType: Transparent
+  disabledShaderPasses:
+  - DepthOnly
+  - SHADOWCASTER
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BaseMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _BumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailAlbedoMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailMask:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _OcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ParallaxMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecGlossMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AddPrecomputedVelocity: 0
+    - _AlphaClip: 0
+    - _AlphaToMask: 0
+    - _Blend: 0
+    - _BlendModePreserveSpecular: 1
+    - _BumpScale: 1
+    - _ClearCoatMask: 0
+    - _ClearCoatSmoothness: 0
+    - _Cull: 2
+    - _Cutoff: 0.5
+    - _DetailAlbedoMapScale: 1
+    - _DetailNormalMapScale: 1
+    - _DstBlend: 10
+    - _DstBlendAlpha: 10
+    - _EnvironmentReflections: 1
+    - _GlossMapScale: 0
+    - _Glossiness: 0
+    - _GlossyReflections: 0
+    - _GradStopCount: 0
+    - _GradientFadeMesh: 0
+    - _GradientIntensity: 1
+    - _GradientUsePosition: 0
+    - _Metallic: 0
+    - _MultiplyAlpha: 1
+    - _OcclusionStrength: 1
+    - _Parallax: 0.005
+    - _QueueOffset: 0
+    - _ReceiveShadows: 1
+    - _Smoothness: 0
+    - _SmoothnessTextureChannel: 0
+    - _SpecularHighlights: 1
+    - _SrcBlend: 1
+    - _SrcBlendAlpha: 1
+    - _Surface: 1
+    - _WorkflowMode: 1
+    - _XRMotionVectorsPass: 1
+    - _ZWrite: 0
+    m_Colors:
+    - _AlphaTimes0: {r: 0, g: 1, b: 0, a: 0}
+    - _AlphaTimes1: {r: 0, g: 0, b: 0, a: 0}
+    - _BaseColor: {r: 0.24313709, g: 0.77883244, b: 0.93333334, a: 0.30588236}
+    - _Color: {r: 0.24313706, g: 0.77883244, b: 0.93333334, a: 0.30588236}
+    - _ColorTimes0: {r: 0, g: 1, b: 0, a: 0}
+    - _ColorTimes1: {r: 0, g: 0, b: 0, a: 0}
+    - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GradKey0: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey1: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey2: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey3: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey4: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey5: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey6: {r: 0, g: 0, b: 0, a: 0}
+    - _GradKey7: {r: 0, g: 0, b: 0, a: 0}
+    - _GradTimes0: {r: 0, g: 1, b: 1, a: 1}
+    - _GradTimes1: {r: 1, g: 1, b: 1, a: 1}
+    - _GradientBounds: {r: -0.5, g: 0.5, b: 0, a: 0}
+    - _GradientDir: {r: 0, g: 1, b: 0, a: 0}
+    - _GradientDirection: {r: 0, g: 1, b: 0, a: 0}
+    - _Key0: {r: 1, g: 0, b: 0, a: 0.7764706}
+    - _Key1: {r: 1, g: 0.2605349, b: 0, a: 1}
+    - _Key2: {r: 1, g: 0.5210664, b: 0.0000043032305, a: 1}
+    - _Key3: {r: 1, g: 0.6660176, b: 0.14033851, a: 1}
+    - _Key4: {r: 1, g: 0.74949986, b: 0.35521957, a: 1}
+    - _Key5: {r: 1, g: 0.8330024, b: 0.5701528, a: 1}
+    - _Key6: {r: 1, g: 0.9165012, b: 0.78507656, a: 1}
+    - _Key7: {r: 1, g: 1, b: 1, a: 1}
+    - _KeyCounts: {r: 2, g: 2, b: 0, a: 0}
+    - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1
+--- !u!114 &6826943858538528632
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Unity.RenderPipelines.Universal.Editor::UnityEditor.Rendering.Universal.AssetVersion
+  version: 10

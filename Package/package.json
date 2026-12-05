@@ -1,0 +1,27 @@
+{
+  "name": "com.shade.nekoshaders",
+  "version": "1.0.1",
+  "displayName": "NekoShaders",
+  "description": "Set of useful shaders.",
+  "unity": "6000.0",
+  "author": {
+    "name": "Shade"
+  },
+  "license": "MIT",
+  "licensesUrl": "https://github.com/im-shadee/NekoShaders/blob/main/Package/LICENSE",
+  "documentationUrl": "https://github.com/im-shadee/NekoShaders",
+  "dependencies": {
+  },
+  "samples": [
+    {
+      "displayName": "GradientMap Shader Samples",
+      "description": "Example scene with materials configured with the GradientMap shader.",
+      "path": "/Samples~/GradientMap"
+    },
+    {
+      "displayName": "GradientOverlay Shader Samples",
+      "description": "Example scene with materials configured with the GradientOverlay shader.",
+      "path": "/Samples~/GradientOverlay"
+    }
+  ]
+}
