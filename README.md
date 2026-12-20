@@ -14,6 +14,7 @@ Here are a few screenshots of my personal favorite shaders.
 
 <img width="800" height="380" alt="Capture d&#39;écran_20261220_141159" src="https://github.com/user-attachments/assets/b1d24f99-8b17-45bb-a785-1ac18d37653b" />
 
+![Demo](shd_lava.gif)
 
 ## 📦 Installation
 
