@@ -8,12 +8,11 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: GradLit_Blank_M
-  m_Shader: {fileID: 4800000, guid: bfcbad8fd33c496a9f7d52f19982ac24, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: 0af14b9f13f27b2f5b90015cb1d0ad7f, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
-  m_InvalidKeywords:
-  - _MULTIPLYALPHA_ON
+  m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
@@ -21,7 +20,8 @@ Material:
   stringTagMap:
     GradientOverlayData: '{"Mode":0}'
     RenderType: Opaque
-  disabledShaderPasses: []
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -90,22 +90,33 @@ Material:
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
+    - _CastShadows: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
+    - _DETAIL_MULX2: 0
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
+    - _EMISSION: 0
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
+    - _GradOffset: 0
+    - _GradScale: 1
+    - _GradWrapMode: 0
+    - _METALLICSPECGLOSSMAP: 0
     - _Metallic: 0
     - _MultiplyAlpha: 1
+    - _NORMALMAP: 0
+    - _OCCLUSIONMAP: 0
     - _OcclusionStrength: 1
+    - _PARALLAXMAP: 0
     - _Parallax: 0.005
+    - _QueueControl: 0
     - _QueueOffset: 0
     - _ReceiveShadows: 1
     - _Smoothness: 0
@@ -116,23 +127,26 @@ Material:
     - _Surface: 0
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
+    - _ZTest: 4
     - _ZWrite: 1
+    - _ZWriteControl: 0
     m_Colors:
     - _AlphaTimes0: {r: 0, g: 1, b: 0, a: 0}
     - _AlphaTimes1: {r: 0, g: 0, b: 0, a: 0}
-    - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BaseColor: {r: 0.4575472, g: 1, b: 0.9839009, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
     - _ColorTimes0: {r: 0, g: 1, b: 0, a: 0}
     - _ColorTimes1: {r: 0, g: 0, b: 0, a: 0}
     - _EmissionColor: {r: 0, g: 0, b: 0, a: 1}
+    - _GradDirection: {r: 0, g: 1, b: 0, a: 0}
     - _GradientDir: {r: 0, g: 1, b: 0, a: 0}
     - _Key0: {r: 1, g: 0, b: 0, a: 0.8117647}
-    - _Key1: {r: 1, g: 0.26053098, b: 0, a: 0.7014054}
-    - _Key2: {r: 1, g: 0.52106196, b: 0, a: 0.5910461}
-    - _Key3: {r: 1, g: 0.66600996, b: 0.14031886, a: 0.48068678}
-    - _Key4: {r: 1, g: 0.7495075, b: 0.35523918, a: 0.37032744}
-    - _Key5: {r: 1, g: 0.83300495, b: 0.57015944, a: 0.25996816}
-    - _Key6: {r: 1, g: 0.9165025, b: 0.7850798, a: 0.14960885}
+    - _Key1: {r: 1, g: 0.2605349, b: 0, a: 0.70140374}
+    - _Key2: {r: 1, g: 0.5210664, b: 0.0000043032305, a: 0.5910427}
+    - _Key3: {r: 1, g: 0.6660138, b: 0.14032868, a: 0.48068172}
+    - _Key4: {r: 1, g: 0.7495037, b: 0.35522938, a: 0.37033248}
+    - _Key5: {r: 1, g: 0.8330024, b: 0.5701528, a: 0.25997153}
+    - _Key6: {r: 1, g: 0.9165012, b: 0.78507656, a: 0.1496105}
     - _Key7: {r: 1, g: 1, b: 1, a: 0.03924954}
     - _KeyCounts: {r: 2, g: 2, b: 0, a: 0}
     - _SpecColor: {r: 0.19999996, g: 0.19999996, b: 0.19999996, a: 1}

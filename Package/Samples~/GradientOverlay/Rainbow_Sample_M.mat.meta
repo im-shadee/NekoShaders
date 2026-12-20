@@ -1,0 +1,8 @@
+fileFormatVersion: 2
+guid: 1ab437eb1f6c12338b7098c6f5e89071
+NativeFormatImporter:
+  externalObjects: {}
+  mainObjectFileID: 2100000
+  userData: '{"m_ColorKeys":[{"color":{"r":1.0,"g":0.0,"b":0.0,"a":1.0},"time":0.0},{"color":{"r":1.0,"g":0.5641353130340576,"b":0.0,"a":1.0},"time":0.20000000298023225},{"color":{"r":1.0,"g":0.883570671081543,"b":0.0,"a":1.0},"time":0.4000000059604645},{"color":{"r":0.11779844760894776,"g":1.0,"b":0.0,"a":1.0},"time":0.6000000238418579},{"color":{"r":0.0,"g":0.7098846435546875,"b":1.0,"a":1.0},"time":0.800000011920929},{"color":{"r":0.4214744567871094,"g":0.0,"b":1.0,"a":1.0},"time":1.0}],"m_AlphaKeys":[{"alpha":1.0,"time":0.0},{"alpha":1.0,"time":1.0}],"m_Mode":0}'
+  assetBundleName: 
+  assetBundleVariant: 

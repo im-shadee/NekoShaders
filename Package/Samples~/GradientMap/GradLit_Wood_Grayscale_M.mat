@@ -21,7 +21,7 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: GradLit_Wood_Grayscale_M
-  m_Shader: {fileID: 4800000, guid: c617e2986df03e1e38cb13b1be44a2d9, type: 3}
+  m_Shader: {fileID: -6465566751694194690, guid: e7ac1218c17c0e185aaaa33483668900, type: 3}
   m_Parent: {fileID: 0}
   m_ModifiedSerializedProperties: 0
   m_ValidKeywords: []
@@ -29,11 +29,12 @@ Material:
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2000
+  m_CustomRenderQueue: -1
   stringTagMap:
     GradientMapData: '{"Colors":[{"r":0.09433960914611817,"g":0.0,"b":0.015551231801509858,"a":1.0},{"r":0.43396228551864626,"g":0.3557042181491852,"b":0.2886258661746979,"a":1.0},{"r":0.5643832683563232,"g":0.5157470107078552,"b":0.48072874546051028,"a":1.0},{"r":0.6886792182922363,"g":0.6065388917922974,"b":0.4970184862613678,"a":1.0},{"r":0.7452830076217651,"g":0.7203234434127808,"b":0.6995816826820374,"a":1.0}],"ColorTimes":[0.0,0.10588235408067703,0.25882354378700259,0.3676508665084839,0.4617685079574585],"Alphas":[1.0,1.0],"AlphaTimes":[0.0,1.0],"Mode":0}'
     RenderType: Opaque
-  disabledShaderPasses: []
+  disabledShaderPasses:
+  - MOTIONVECTORS
   m_LockedProperties: 
   m_SavedProperties:
     serializedVersion: 3
@@ -106,22 +107,29 @@ Material:
     - _Blend: 0
     - _BlendModePreserveSpecular: 1
     - _BumpScale: 1
+    - _CastShadows: 1
     - _ClearCoatMask: 0
     - _ClearCoatSmoothness: 0
     - _Cull: 2
     - _Cutoff: 0.5
+    - _DETAIL_MULX2: 0
     - _DetailAlbedoMapScale: 1
     - _DetailNormalMapScale: 1
     - _DstBlend: 0
     - _DstBlendAlpha: 0
+    - _EMISSION: 0
     - _EnvironmentReflections: 1
     - _GlossMapScale: 0
     - _Glossiness: 0
     - _GlossyReflections: 0
     - _GradientIntensity: 1
+    - _METALLICSPECGLOSSMAP: 0
     - _Metallic: 0
     - _MultiplyAlpha: 0
+    - _NORMALMAP: 0
+    - _OCCLUSIONMAP: 0
     - _OcclusionStrength: 1
+    - _PARALLAXMAP: 0
     - _Parallax: 0.005
     - _QueueControl: 0
     - _QueueOffset: 0
@@ -134,7 +142,9 @@ Material:
     - _Surface: 0
     - _WorkflowMode: 1
     - _XRMotionVectorsPass: 1
+    - _ZTest: 4
     - _ZWrite: 1
+    - _ZWriteControl: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
     - _Color: {r: 1, g: 1, b: 1, a: 1}
