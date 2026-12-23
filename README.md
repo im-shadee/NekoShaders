@@ -2,9 +2,9 @@
 
 NekoShaders is a suite of useful shaders that I'm making as I'm learning/experimenting with HLSL / Unity's ShaderGraph. Check shader compatibility [here](https://github.com/im-shadee/NekoShaders/blob/main/shader_compatibility_list.md).
 
-[Installation](#-installation)
+[Installation](#-installation) • [License](#-license)
 
-You can find guides [here](https://github.com/im-shadee/NekoShaders/blob/main/Guides/) for more details on some of the more complex shaders.
+You can find guides [here](https://github.com/im-shadee/NekoShaders/blob/main/Guides/) (coming soon) for more details on some of the more complex shaders.
 
 ## Showcase
 
@@ -14,7 +14,9 @@ Here are a few screenshots of my personal favorite shaders.
 
 <img width="800" height="380" alt="Capture d&#39;écran_20261220_141159" src="https://github.com/user-attachments/assets/b1d24f99-8b17-45bb-a785-1ac18d37653b" />
 
-![Demo](shd_lava.gif)
+![Demo-Lav](shd_lava.gif)
+
+![Demo-Poison](shd_poison.gif)
 
 ## 📦 Installation
 
